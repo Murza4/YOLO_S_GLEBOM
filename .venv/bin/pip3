@@ -1,4 +1,4 @@
-#!/Users/pvmurz10/Documents/VS_Code/PyTorch_yolov5/.venv/bin/python3
+#!/Users/ivanmurzakov/Desktop/YOLO/PyTorch_yolov5/.venv/bin/python3.11
 # -*- coding: utf-8 -*-
 import re
 import sys
